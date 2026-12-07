@@ -5,8 +5,7 @@ function sayHello() {
 
 // التعريف بالبحث
 function showInfo() {
-    document.getElementById("result").innerText =
-    "هذا البحث يتحدث عن الذكاء الاصطناعي وتقنياته واستخداماته ودوره في مساعدة المطورين.";
+    document.getElementById("result").innerText رويوتات الدردشه Chatbotsهذا البحث يتحدث عن.";
 }
 
 // تغيير لون الخلفية
